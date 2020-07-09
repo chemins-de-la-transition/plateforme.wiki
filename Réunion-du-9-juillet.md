@@ -1,6 +1,3 @@
-Réunions v1 CdlT
-====
-
 # 9 juillet
 
 * Jérémy
