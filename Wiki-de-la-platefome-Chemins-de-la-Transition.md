@@ -1,5 +1,3 @@
-# Welcome sur wiki plateforme des Chemins de la Transition !!
-
 ## Réunions
 [[Réunion du 9 juillet]]
 
