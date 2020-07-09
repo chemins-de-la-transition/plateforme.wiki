@@ -1,10 +1,34 @@
-# Welcome to the plateforme wiki !!
+# Welcome sur wiki plateforme des Chemins de la Transition !!
+
+## Réunions
+[[Réunion du 9 juillet]]
 
 ## Ressources 
 * [Github du projet](https://github.com/chemins-de-la-transition/plateforme)
 * [Travail UX - Rachel](https://drive.google.com/drive/folders/1nUZy8WPyGA6OzxKT-5U_TSiLahp-1ReT?usp=sharing)
 * [Gogocarto du projet](http://lescheminsdelatransition.org/integration/#/carte/@47.25,2.99,5z?cat=all)
 * [User stories](https://docs.google.com/spreadsheets/d/1-229AckHqBHALH56XW04I639M6eIT1uveow6B-12qxk/edit?usp=sharing)
+* [Donner un feedback, proposer une issue](https://github.com/chemins-de-la-transition/plateforme/issues)
+* [Accéder à la gestion de projet](https://github.com/chemins-de-la-transition/plateforme/projects/1)
 
-## Réunions
-[[Réunion du 9 juillet]]
+## Option techno
+* [Semantic Media Wiki](https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki) : Excitant parce que sémantique, migration facilitée, déployable rapidement 
+* [Goggocarto](gogocarto.fr/), la référence carto !
+
+
+## Gestion financière
+* 4000 € de budget
+* Rétributions en [co-rémunération](https://movilab.org/wiki/Coremuneration) (pot commun) 
+
+## Temporalité
+* Sortie visée au 1 er aout
+* Début du projet le 10 juillet 
+
+## Features
+* La principale : Quand on crée une ressource SMW, on peut la créer automatiquement sur gogocarto via l'API. 
+* Authentification commune OIDC - SMW / Gogocarto
+
+## Organisation du projet
+* Lead : Jeremy Dufraisse
+* Spécifictions : Pierre Bouvier Muller
+* Feedbacks : David & Guillaume
