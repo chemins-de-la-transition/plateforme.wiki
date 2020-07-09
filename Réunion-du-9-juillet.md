@@ -1,5 +1,18 @@
 # 9 juillet
 
+--- Relevé de décision ---
+-> Si vous manquez de temps pour lire la prise de note, voici un condensé : 
+**Décisions**: 
+- On part sur une stack SemanticMediaWiki + gogocarto
+- On utilise le budget par la méthode de la [co-rémunération](https://movilab.org/wiki/Coremuneration)
+**Information**: 
+- Jeremy est en lead sur le sujet, Pierre en soutien, David et Guillaume épaulent.
+- On fait les specs au fil de l'eau grâce aux issues github
+--- End ---
+
+
+
+## Acteurs :
 * Jérémy
 * Pierre 
 * David 
