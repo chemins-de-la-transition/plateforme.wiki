@@ -10,8 +10,12 @@
 * [Accéder à la gestion de projet](https://github.com/chemins-de-la-transition/plateforme/projects/1)
 
 ## Option techno
-* [Semantic Media Wiki](https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki) : Excitant parce que sémantique, migration facilitée, déployable rapidement 
-* [Goggocarto](gogocarto.fr/), la référence carto !
+* V1 
+   * [Semantic Media Wiki](https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki) : Excitant parce que sémantique, migration facilitée, déployable rapidement 
+   * [Goggocarto](gogocarto.fr/), la référence carto !
+* V2
+   * [SemApps](https://semapps.org/)
+   * [Goggocarto](gogocarto.fr/), la référence carto !
 
 
 ## Gestion financière
