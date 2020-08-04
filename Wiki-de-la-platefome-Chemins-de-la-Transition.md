@@ -1,6 +1,7 @@
 ## Réunions
-[[Rétrospective du 3 août]]  
-[[Réunion du 9 juillet]]
+* [[Actions entre le 3 août et le 10 août]]
+* [[Rétrospective du 3 août]]  
+* [[Réunion du 9 juillet]]
 
 ## Ressources 
 * [Github du projet](https://github.com/chemins-de-la-transition/plateforme)
