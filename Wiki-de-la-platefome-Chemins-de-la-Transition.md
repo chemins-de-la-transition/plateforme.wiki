@@ -12,11 +12,11 @@
 
 ## Option techno
 * V1 
-   * [Semantic Media Wiki](https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki) : Excitant parce que sémantique, migration facilitée, déployable rapidement 
-   * [Goggocarto](gogocarto.fr/), la référence carto !
+   * ~~[Semantic Media Wiki](https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki)~~ [[YesWiki]] : Excitant parce que sémantique, migration facilitée, déployable rapidement 
+   * [Gogocarto](gogocarto.fr/), la référence carto !
 * V2
    * [SemApps](https://semapps.org/)
-   * [Goggocarto](gogocarto.fr/), la référence carto !
+   * [Gogocarto](gogocarto.fr/), la référence carto !
 
 
 ## Gestion financière
@@ -24,16 +24,16 @@
 * Rétributions en [co-rémunération](https://movilab.org/wiki/Coremuneration) (pot commun) 
 
 ## Temporalité
-* Sortie visée au 1 er aout
+* Sortie visée au ~~1 er~~ 15 aout
 * Début du projet le 10 juillet 
 
 ## Features
-* La principale : Quand on crée une ressource SMW, on peut la créer automatiquement sur gogocarto via l'API. 
+* La principale : Quand on crée une ressource [[YesWiki]], on peut la créer automatiquement sur gogocarto via l'API.
 * Authentification commune OIDC - SMW / Gogocarto
 
 ## Organisation du projet
 * Lead : Jeremy Dufraisse
-* Spécifictions : Pierre Bouvier Muller
+* Spécifications : Pierre Bouvier Muller
 * Feedbacks : David & Guillaume
 
 ## Doc
