@@ -2,11 +2,10 @@
 
 _Liste des actions réalisées sur la période ci-dessus._
 
+Pour éviter les doublons d'information (risque d'erreur, d'oubli, etc), il existe la possibilité de suivre toute l'actualité du kanban:
+ - Méthode 1 : avec ce lien : https://github.com/chemins-de-la-transition/plateforme/projects/1/activity
+ - Méthode 2 : en allant sur https://github.com/chemins-de-la-transition/plateforme/projects/1 et en cliquant sur `Menu` en haut à droite
+
+Il reste quelques informations qui n'y sont pas:
  - Création d'une fiche de documentation [YesWiki](https://github.com/chemins-de-la-transition/plateforme/wiki/YesWiki)
- - Fermeture de l'issue [Installer Media Wiki + Semantic Media Wiki](https://github.com/chemins-de-la-transition/plateforme/issues/68)
- - Fermeture de l'issue [Mettre en forme MediaWiki](https://github.com/chemins-de-la-transition/plateforme/issues/70)
- - Changement du titre pour l'issue [Mettre en place une passerelle YesWiki vers Gogocarto](https://github.com/chemins-de-la-transition/plateforme/issues/69)
- - Création de l'issue [Installer YesWiki Doryphore](https://github.com/chemins-de-la-transition/plateforme/issues/73)
  - Création de la plate-forme à cette adresse : https://lescheminsdelatransition.org/plateforme
- - Création de l'issue [Valider les paramètres de configuration de la plateforme V1](https://github.com/chemins-de-la-transition/plateforme/issues/74) et assignation à Pierre, Guillaume et Jérémy
- - Création de l'issue [Valider les droits d'accès plateforme V1](https://github.com/chemins-de-la-transition/plateforme/issues/75) et assignation à Pierre, Guillaume et Jérémy
