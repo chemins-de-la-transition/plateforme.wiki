@@ -1,3 +1,9 @@
+## Actualités
+
+Pour suivre toute l'actualité du kanban:
+* Méthode 1 : avec ce lien : https://github.com/chemins-de-la-transition/plateforme/projects/1/activity
+* Méthode 2 : en allant sur https://github.com/chemins-de-la-transition/plateforme/projects/1 et en cliquant sur `Menu` en haut à droite
+
 ## Réunions
 * [[Actions entre le 3 août et le 10 août]]
 * [[Rétrospective du 3 août]]  
