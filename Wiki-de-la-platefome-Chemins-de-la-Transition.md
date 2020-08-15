@@ -5,6 +5,7 @@ Pour suivre toute l'actualité du kanban:
 * Méthode 2 : en allant sur https://github.com/chemins-de-la-transition/plateforme/projects/1 et en cliquant sur `Menu` en haut à droite
 
 ## Réunions
+* [[Réunion autour du 20 août]]
 * [[Actions entre le 3 août et le 10 août]]
 * [[Rétrospective du 3 août]]  
 * [[Réunion du 9 juillet]]
