@@ -2,7 +2,7 @@
 
 _Réunion en cours de planification_
 
-Durée prévue : 1h30
+Durée prévue : ~~1h30~~ -> 45 min
 
 **Animateur**  : Jérémy  
 **Secrétaire** : Jérémy + à définir
