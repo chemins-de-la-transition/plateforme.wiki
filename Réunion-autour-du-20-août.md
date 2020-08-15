@@ -13,4 +13,5 @@ Durée prévue : 1h30
  - accueil des nouveaux / présentation de la plate-forme
  - point sur les colonnes `Done` et `Review` du Github (sans entrer dans les détails)
  - rangement dossier Plateforme du Drive + Wiki Github (Qui ? Comment, ...etc)
- - Cahier des charges et/ou financement de la plateforme V1 (à choisir en fonction du temps restant)
+ - Cahier des charges V1 : où en sommes-nous ?
+ - ~~financement de la plateforme V1~~
