@@ -9,6 +9,8 @@ Durée prévue : 1h30
 
 ## Ordre du jour
 
+**Objectif principal : synergie de l'équipe plateforme**
+
  - tour de présentation/météo
  - accueil des nouveaux / présentation de la plate-forme
  - point sur les colonnes `Done` et `Review` du Github (sans entrer dans les détails) + information sur le fonctionnement du projet dans GitHub
