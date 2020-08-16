@@ -39,7 +39,7 @@ Pour suivre toute l'actualité du kanban:
 * Rétributions en [co-rémunération](https://movilab.org/wiki/Coremuneration) (pot commun) 
 
 ## Temporalité
-* Sortie visée au ~~1 er~~ 15 aout
+* Sortie visée au 15 aout
 * Début du projet le 10 juillet 
 
 ## Features
