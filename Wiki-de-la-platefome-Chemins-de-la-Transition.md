@@ -10,16 +10,24 @@ Pour suivre toute l'actualité du kanban:
 * [[Réunion du 9 juillet]]
 
 ## Ressources 
+
+### GitHub
 * [Github du projet](https://github.com/chemins-de-la-transition/plateforme)
-* [Travail UX - Rachel](https://drive.google.com/drive/folders/1nUZy8WPyGA6OzxKT-5U_TSiLahp-1ReT?usp=sharing)
-* [Gogocarto du projet](http://lescheminsdelatransition.org/integration/#/carte/@47.25,2.99,5z?cat=all)
-* [User stories](https://docs.google.com/spreadsheets/d/1-229AckHqBHALH56XW04I639M6eIT1uveow6B-12qxk/edit?usp=sharing)
 * [Donner un feedback, proposer une issue](https://github.com/chemins-de-la-transition/plateforme/issues)
 * [Accéder à la gestion de projet](https://github.com/chemins-de-la-transition/plateforme/projects/1)
 
+### Google Drive
+* [Travail UX - Rachel](https://drive.google.com/drive/folders/1nUZy8WPyGA6OzxKT-5U_TSiLahp-1ReT?usp=sharing)
+* [User stories](https://docs.google.com/spreadsheets/d/1-229AckHqBHALH56XW04I639M6eIT1uveow6B-12qxk/edit?usp=sharing)
+* [Dossier sur la plateforme](https://drive.google.com/drive/folders/1MOG6YcUpIzE3MNhTTo2P2_H0itHCOaZp)
+
+### Sites
+* [Gogocarto du projet](http://lescheminsdelatransition.org/integration/#/carte/@47.25,2.99,5z?cat=all)
+* [Plateforme V1 en YesWiki](https://lescheminsdelatransition.org/plateforme)
+
 ## Option techno
 * V1 
-   * ~~[Semantic Media Wiki](https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki)~~ [[YesWiki]] : Excitant parce que sémantique, migration facilitée, déployable rapidement 
+   * [[YesWiki]] : Excitant parce que sémantique, migration facilitée, déployable rapidement 
    * [Gogocarto](gogocarto.fr/), la référence carto !
 * V2
    * [SemApps](https://semapps.org/)
