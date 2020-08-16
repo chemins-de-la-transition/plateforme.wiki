@@ -6,7 +6,6 @@ Pour suivre toute l'actualité du kanban:
 
 ## Réunions
 * [[Réunion autour du 20 août]]
-* [[Actions entre le 3 août et le 10 août]]
 * [[Rétrospective du 3 août]]  
 * [[Réunion du 9 juillet]]
 
@@ -48,3 +47,4 @@ Pour suivre toute l'actualité du kanban:
 
 * [[Media-wiki---semantic]]
 * [[YesWiki]]
+* [[Comment puis-je aider sur la plateforme V1 ? C'est simple ...]]
