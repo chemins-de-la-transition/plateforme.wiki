@@ -3,7 +3,7 @@
 ## Relevé de décisions
 
  - réunions plateforme bi-hebdomadaires avec l'intention “Qui fait quoi ? Où allons-nous”
- - Jérémy lance un sondage pour choisir le jour régulier de cette réunion et organise la prochaine : https://date.infini.fr/9oGRwKEv7hd9QJLg
+ - Jérémy lance un sondage pour choisir le jour régulier de cette réunion et organise la prochaine : https://date.le-filament.com/j2enJ4gx8IrKaloj
  - Mettre dans l'ordre du jour Vie-asso : définition des rôles comme par ex. rôles produit V0.1, validation V0.1, documentation, ...
  - Cahier des charges à concevoir ensemble : https://docs.google.com/document/d/1q0qdfdT2Gl_bnTkcURRu9bPeJeNl_3LVC52tzTQWk1s/edit
  - Jérémy organise la réunion de validation de ce cahier des charges dans deux semaines ouvertes à une équipe plus large que la plateforme
