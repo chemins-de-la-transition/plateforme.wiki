@@ -1,6 +1,6 @@
 # Réunion autour du 20 août
 
-_Réunion en cours de planification_
+CR en direct : https://pad.lescommuns.org/clp8efY3RGivATd-FVMYrg?view
 
 Durée prévue : ~~1h30~~ -> 45 min
 
