@@ -1,1 +1,1 @@
-Déplacé vers [[Réunion-plateforme-24-aout-2020]]
+Déplacé vers [[Réunion-plate-forme-24-aout-2020]]
