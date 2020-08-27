@@ -60,5 +60,5 @@
  - Accueil de Lucie:
    - par Jérémy pour présenter la plateforme
    - par Valentine pour l'association Chemins de la transition
-   - Comptable, expérience en développement WEB technologie SPIP
+   - Photographe, expérience en développement WEB technologie SPIP
    - motivée pour tester la version 0.1 YesWiki
