@@ -5,6 +5,7 @@ Pour suivre toute l'actualité du kanban:
 * Méthode 2 : en allant sur https://github.com/chemins-de-la-transition/plateforme/projects/1 et en cliquant sur `Menu` en haut à droite
 
 ## Réunions
+* [[Réunion Cercle-Plateforme 15 septembre 2020]]
 * [[Réunion-plate-forme-24-aout-2020]]
 * [[Rétrospective du 3 août]]  
 * [[Réunion du 9 juillet]]
