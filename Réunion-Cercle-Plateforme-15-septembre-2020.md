@@ -4,6 +4,7 @@
 
  - pas de canal Matrix dédié Plateforme pour le moment : discussions dans le canal Principal
  - prochaine réunion mardi 29 septembre 10 h https://zoom.us/j/98715620280
+ - Jérémy archivera les Issues de la colonne `Done` au 18 septembre : https://github.com/chemins-de-la-transition/plateforme/projects/1
 
 ## Notes d'intérêt
 
