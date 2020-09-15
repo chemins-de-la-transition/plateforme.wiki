@@ -3,6 +3,7 @@
 ## Relevé de décisions
 
  - pas de canal Matrix dédié Plateforme pour le moment : discussions dans le canal Principal
+ - prochaine réunion mardi 29 septembre 10 h
 
 ## Notes d'intérêt
 
