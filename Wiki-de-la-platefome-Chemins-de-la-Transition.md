@@ -11,6 +11,8 @@ Pour suivre toute l'actualité du kanban:
 * [[Rétrospective du 3 août]]  
 * [[Réunion du 9 juillet]]
 
+_Archive des CR : GDrive [Chemins de la Transition/Plateforme Web CDLT/Comptes-rendus Plateforme/](https://drive.google.com/drive/folders/14DgQNFBmaiXekfsDWaIQGXpNi5JostWI)_
+
 ## Ressources 
 
 ### GitHub
