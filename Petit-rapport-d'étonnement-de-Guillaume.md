@@ -27,8 +27,8 @@ NB : Globalement c'est super, j'ai naturellement focusé sur les pistes d'améli
 
 ### Fiche initiative accueillante 
 - Parcours thématiques : Je mettrais sur un même onglet : Types de parcours, thématiques et compétences. Thématiques devant être normé - compétences pouvant être laissé libre.. 
--  Effectif salarié / bénévole / Nombre d'adhérents / bénéficiaires : Je l'enlèverais, ca fait très administratif et qu'est ce que ça apporte ? Par ailleurs ca cible vraiment les assos classiques à l'ancienne, et c'est peu flatteur pour les trucs petits ou émergents.
-- Formations proposées : Je l'enlèverais
+-  ~~Effectif salarié / bénévole / Nombre d'adhérents / bénéficiaires : Je l'enlèverais, ca fait très administratif et qu'est ce que ça apporte ? Par ailleurs ca cible vraiment les assos classiques à l'ancienne, et c'est peu flatteur pour les trucs petits ou émergents.~~ Fait
+- ~~Formations proposées : Je l'enlèverais~~ Fait
 - Fiche près de chez nous : Je ne vois pas trop l'intérêt => Par contre, ca vaudrait le coup de demander à chaque fois ... "Êtes vous référencé sur près de chez nous ? Si non, n'hésitez pas à le faire en cliquant ici"  
 - Je me demande si on ne peut pas rassembler sur une même fiche coordonnées et localisation
 - Pour dormir : "En autonomie" ca veut dire quoi ? Camping ? 
