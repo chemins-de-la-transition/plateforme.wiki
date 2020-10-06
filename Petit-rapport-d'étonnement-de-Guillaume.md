@@ -9,8 +9,8 @@ NB : Globalement c'est super, j'ai naturellement focusé sur les pistes d'améli
 ## Pistes d'amélioration
 
 ### HomePage
-- Il nous faudrait une charte graphique ... Ce vert est tout de même un peu triste, et l'image qu'on a piquée aux villes et territoires en transition est un peu cliché ;) => Ils font chier les petits débrouillards
-- En titre, je verrais bien : Bienvenu.e.s sur les Chemins de la Transition
+- Il nous faudrait une charte graphique ... Ce vert est tout de même un peu triste, et l'image qu'on a piquée aux villes et territoires en transition est un peu cliché ;) => [cf. #126](https://github.com/chemins-de-la-transition/plateforme/issues/126)
+- En titre, je verrais bien : Bienvenu.e.s sur les Chemins de la Transition => Bienvenue est ici le nom pour accueillir donc pas d'accord.
 - En sous-titre : La première plateforme d'apprentissages itinérants. 
 - "Je suis chemineuse ou chemineur" => C'est pas sexy .. Il faut vraiment qu'on trouve une alternative à chemineur.se .. Je plaide de mon côté pour "Je suis voyageuse / voyageur". [cf. #121](https://github.com/chemins-de-la-transition/plateforme/issues/121)
 - "Je suis initiative accueillante" => Pas sexy non plus .. Je plaiderait pour "Je suis accueillant.e" [cf. #122](https://github.com/chemins-de-la-transition/plateforme/issues/122)
