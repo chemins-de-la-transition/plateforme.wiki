@@ -26,7 +26,7 @@ NB : Globalement c'est super, j'ai naturellement focusé sur les pistes d'améli
 - Si inscription : Ce serait génial d'avoir, à côté de chaque fiche de chaque lieu, un bouton de type "Ajouter à mon panier / wishlist / itinéraire", avec la possibilité de créer plusieurs wish lists comme on crée plusieurs playlists ... [cf. #128](https://github.com/chemins-de-la-transition/plateforme/issues/128)
 
 ### Fiche initiative accueillante 
-- Parcours thématiques : Je mettrais sur un même onglet : Types de parcours, thématiques et compétences. Thématiques devant être normé - compétences pouvant être laissé libre.. 
+- Parcours thématiques : Je mettrais sur un même onglet : Types de parcours, thématiques et compétences. Thématiques devant être normé - compétences pouvant être laissé libre.. [cf. #131](https://github.com/chemins-de-la-transition/plateforme/issues/131)
 -  ~~Effectif salarié / bénévole / Nombre d'adhérents / bénéficiaires : Je l'enlèverais, ca fait très administratif et qu'est ce que ça apporte ? Par ailleurs ca cible vraiment les assos classiques à l'ancienne, et c'est peu flatteur pour les trucs petits ou émergents.~~ Fait
 - ~~Formations proposées : Je l'enlèverais~~ Fait
 - ~~Fiche près de chez nous : Je ne vois pas trop l'intérêt => Par contre, ca vaudrait le coup de demander à chaque fois ... "Êtes vous référencé sur près de chez nous ? Si non, n'hésitez pas à le faire en cliquant ici"~~ Fait
