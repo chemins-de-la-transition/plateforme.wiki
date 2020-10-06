@@ -22,8 +22,8 @@ NB : Globalement c'est super, j'ai naturellement focusé sur les pistes d'améli
 - Facebook : Je mettrais une entête du style "Suivez nous, partagez nous !" [cf. #124](https://github.com/chemins-de-la-transition/plateforme/issues/124)
 
 ### Comment ca marche chemineur
-- "en vous créant un profil sur le site." On ne sait pas comment suivre ce call to action => Mettre un lien ou l''enlever ? 
-- Si inscription : Ce serait génial d'avoir, à côté de chaque fiche de chaque lieu, un bouton de type "Ajouter à mon panier / wishlist / itinéraire", avec la possibilité de créer plusieurs wish lists comme on crée plusieurs playlists ... 
+- "en vous créant un profil sur le site." On ne sait pas comment suivre ce call to action => Mettre un lien ou l''enlever ? => Proposé un bouton "Créer mon profil" sous le paragraphe [cf. #127](https://github.com/chemins-de-la-transition/plateforme/issues/127)
+- Si inscription : Ce serait génial d'avoir, à côté de chaque fiche de chaque lieu, un bouton de type "Ajouter à mon panier / wishlist / itinéraire", avec la possibilité de créer plusieurs wish lists comme on crée plusieurs playlists ... [cf. #128](https://github.com/chemins-de-la-transition/plateforme/issues/128)
 
 ### Fiche initiative accueillante 
 - Parcours thématiques : Je mettrais sur un même onglet : Types de parcours, thématiques et compétences. Thématiques devant être normé - compétences pouvant être laissé libre.. 
