@@ -11,11 +11,11 @@ NB : Globalement c'est super, j'ai naturellement focusé sur les pistes d'améli
 ### HomePage
 - Il nous faudrait une charte graphique ... Ce vert est tout de même un peu triste, et l'image qu'on a piquée aux villes et territoires en transition est un peu cliché ;) => [cf. #126](https://github.com/chemins-de-la-transition/plateforme/issues/126)
 - En titre, je verrais bien : Bienvenu.e.s sur les Chemins de la Transition => Bienvenue est ici le nom pour accueillir donc pas d'accord.
-- En sous-titre : La première plateforme d'apprentissages itinérants. 
+- En sous-titre : La première plateforme d'apprentissages itinérants. => Fait
 - "Je suis chemineuse ou chemineur" => C'est pas sexy .. Il faut vraiment qu'on trouve une alternative à chemineur.se .. Je plaide de mon côté pour "Je suis voyageuse / voyageur". [cf. #121](https://github.com/chemins-de-la-transition/plateforme/issues/121)
 - "Je suis initiative accueillante" => Pas sexy non plus .. Je plaiderait pour "Je suis accueillant.e" [cf. #122](https://github.com/chemins-de-la-transition/plateforme/issues/122)
 - ~~Recherche avancée => Je l'enlèverais pour le moment~~ ... Fait 
-- "Les lieux" => A la place, je mettrais un call to actioon de type "Construisez votre chemin ! [cf. #123](https://github.com/chemins-de-la-transition/plateforme/issues/123)
+- "Les lieux" => A la place, je mettrais un call to action de type "Construisez votre chemin ! [cf. #123](https://github.com/chemins-de-la-transition/plateforme/issues/123)
 - ~~Parcours thématiques : "L'entrée Lowtech Lab, Fab Lab, Recyclerie (2)" me pose question. Pour moi la colonne de droite a vocation à lister les thématiques ... Les parcours résultent selon moi d'une combinatoire entre les "types de parcours" et les "thématiques" => Je mettrais juste "Thématiques"~~ Fait
 - Prochains parcours thématiques => Est-ce que c'est ceux qu'on va créer ? Ou est-ce que c'est les prochains "voyages apprenants organisés"=> Pas important cependant
 - ~~Détails sur les partenaires et l'écosystème... : Je l'enlèverais...~~ Fait
