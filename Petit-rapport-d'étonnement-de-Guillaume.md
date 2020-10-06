@@ -16,10 +16,10 @@ NB : Globalement c'est super, j'ai naturellement focusé sur les pistes d'améli
 - "Je suis initiative accueillante" => Pas sexy non plus .. Je plaiderait pour "Je suis accueillant.e" [cf. #122](https://github.com/chemins-de-la-transition/plateforme/issues/122)
 - ~~Recherche avancée => Je l'enlèverais pour le moment~~ ... Fait 
 - "Les lieux" => A la place, je mettrais un call to actioon de type "Construisez votre chemin ! [cf. #123](https://github.com/chemins-de-la-transition/plateforme/issues/123)
-- Parcours thématiques : "L'entrée Lowtech Lab, Fab Lab, Recyclerie (2)" me pose question. Pour moi la colonne de droite a vocation à lister les thématiques ... Les parcours résultent selon moi d'une combinatoire entre les "types de parcours" et les "thématiques" => Je mettrais juste "Thématiques"
+- ~~Parcours thématiques : "L'entrée Lowtech Lab, Fab Lab, Recyclerie (2)" me pose question. Pour moi la colonne de droite a vocation à lister les thématiques ... Les parcours résultent selon moi d'une combinatoire entre les "types de parcours" et les "thématiques" => Je mettrais juste "Thématiques"~~ Fait
 - Prochains parcours thématiques => Est-ce que c'est ceux qu'on va créer ? Ou est-ce que c'est les prochains "voyages apprenants organisés"=> Pas important cependant
-- Détails sur les partenaires et l'écosystème... : Je l'enlèverais...
-- Facebook : Je mettrais une entête du style "Suivez nous, partagez nous !"
+- ~~Détails sur les partenaires et l'écosystème... : Je l'enlèverais...~~ Fait
+- Facebook : Je mettrais une entête du style "Suivez nous, partagez nous !" [cf. #124](https://github.com/chemins-de-la-transition/plateforme/issues/124)
 
 ### Comment ca marche chemineur
 - "en vous créant un profil sur le site." On ne sait pas comment suivre ce call to action => Mettre un lien ou l''enlever ? 
