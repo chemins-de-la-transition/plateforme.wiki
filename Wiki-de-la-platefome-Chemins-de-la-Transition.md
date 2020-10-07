@@ -5,7 +5,7 @@
 * [[Rétrospective du 3 août]]  
 * [[Réunion du 9 juillet]]
 
-_Archive des CR : GDrive [Chemins de la Transition/Plateforme Web CDLT/Comptes-rendus Plateforme/](https://drive.google.com/drive/folders/14DgQNFBmaiXekfsDWaIQGXpNi5JostWI)_
+_Résumé des CR : GDrive [Chemins de la Transition/SUIVI D'ACTIVITES CDLT 2019-2020.docx](https://docs.google.com/document/d/1k7p-lGhbMlq6EumQCKwIfGU3gm1W-0QR/edit)_
 
 ## Ressources 
 
