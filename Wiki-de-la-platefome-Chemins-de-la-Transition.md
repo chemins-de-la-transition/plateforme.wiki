@@ -24,20 +24,20 @@ _Résumé des CR : GDrive [Chemins de la Transition/SUIVI D'ACTIVITES CDLT 2019-
 * [Plateforme V1 en YesWiki](https://lescheminsdelatransition.org/plateforme)
 
 ## Option techno
-* V1 
+* V0.1 
    * [[YesWiki]] : Excitant parce que sémantique, migration facilitée, déployable rapidement 
    * [Gogocarto](gogocarto.fr/), la référence carto !
-* V2
+* V1 puis V2
    * [SemApps](https://semapps.org/)
    * [Gogocarto](gogocarto.fr/), la référence carto !
 
 
 ## Gestion financière
-* 4000 € de budget
+* 4000 € de budget pour la V0.1
 * Rétributions en [co-rémunération](https://movilab.org/wiki/Coremuneration) (pot commun) 
 
 ## Temporalité
-* Sortie visée au 15 aout
+* Sortie visée au 30 octobre
 * Début du projet le 10 juillet 
 
 ## Features
