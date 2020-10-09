@@ -53,4 +53,5 @@ _Bon test et merci ;-)_
 [canal CdlT - Contributeurs]: https://app.element.io/#/room/#cdlt-contributeurs:matrix.virtual-assembly.org
 
 [Tutoriel GitHub](https://github.com/assemblee-virtuelle/Documentation/blob/master/Guide%20du%20nouvel%20arrivant/Tutoriel%20Github.md)
+
 [Tutoriel Matrix / Element](https://github.com/assemblee-virtuelle/Documentation/blob/master/Guide%20du%20nouvel%20arrivant/Tutoriel%20Element.md)
