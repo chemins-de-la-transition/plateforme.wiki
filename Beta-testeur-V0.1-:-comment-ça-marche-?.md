@@ -36,7 +36,7 @@ Mot de passe : celui de la boîte de messagerie des Chemins de la Transition. @j
    - rends-toi sur [l'espace de recherche d'Issues](https://github.com/chemins-de-la-transition/plateforme/issues?q=is%3Aissue)
    - tape un mot clé pour vérifier qu'il n'existe pas déjà une issue associée
      - si une issue proche existe déjà, rends-toi dessus pour ajouter ton commentaire.
-     - si aucune issue ne semble couvrir ta demande, alors crée une nouvelle issue [ICI](https://github.com/chemins-de-la-transition/plateforme/issues/new). Le titre doit être clair et précis pour définir une action unitaire.
+     - si aucune issue ne semble couvrir ta demande, alors crée une nouvelle issue [ICI](https://github.com/chemins-de-la-transition/plateforme/issues/new). Le titre doit être clair et précis pour définir une action unitaire. Pour en faciliter l'indexation et le repérage, dans le bloc "Projects", tu peux ajouter "V0.1-CdlT-YesWiki", en "To Do".
  - _**J'ai noté toutes mes remarques dans un fichier docx. où puis-je le poser ?**_ 
    - Nulle part. Ça va nous être fastidieux de le découper en petites actions. Nous préférons que tu te charges de créer une issue pour chacun de tes paragraphes.  
  - _**J'ai envie de poser une question à tout le monde ou de solliciter un avis**_
