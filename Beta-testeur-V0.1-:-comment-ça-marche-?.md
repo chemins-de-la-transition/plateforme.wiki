@@ -55,3 +55,5 @@ _Bon test et merci ;-)_
 [Tutoriel GitHub](https://github.com/assemblee-virtuelle/Documentation/blob/master/Guide%20du%20nouvel%20arrivant/Tutoriel%20Github.md)
 
 [Tutoriel Matrix / Element](https://github.com/assemblee-virtuelle/Documentation/blob/master/Guide%20du%20nouvel%20arrivant/Tutoriel%20Element.md)
+
+`<small>Vous n'en avez en règle générale nullement besoin pour les tests, mais pour les curieux et certaines tâches de vérification spécifiques : les [Spécifications de haut niveau de la plateforme V0.1](https://docs.google.com/document/d/1q0qdfdT2Gl_bnTkcURRu9bPeJeNl_3LVC52tzTQWk1s) =)</small>`
