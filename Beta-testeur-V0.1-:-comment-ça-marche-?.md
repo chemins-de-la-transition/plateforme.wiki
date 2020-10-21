@@ -28,9 +28,9 @@ Mot de passe : celui de la boîte de messagerie des Chemins de la Transition. @j
 ## Comment partager mes remarques ?
 
  - Pour les remarques positives, les encouragements, déjà merci ;-) : 
-   - partage-les dans le [canal CdlT - Contributeurs], ça nous fera plaisir.
+   - partage-les dans le ~~[canal CdlT - Contributeurs]~~ [canal CdlT - Beta Test V0.1], ça nous fera plaisir.
    (GitHub n'est pas vraiment adéquat pour ces partages)
- - _**J'ai une question, une demande d'aide.**_ Idem : [canal CdlT - Contributeurs] ou en direct en message privé @j3rem:matrix.org
+ - _**J'ai une question, une demande d'aide.**_ Idem : ~~[canal CdlT - Contributeurs]~~ [canal CdlT - Beta Test V0.1] ou en direct en message privé @j3rem:matrix.org
  - _**J'ai une proposition d'amélioration, j'ai trouvé une erreur, j'ai trouvé un bug**_:
    - découpe ta remarque en plusieurs actions unitaires
    - rends-toi sur [l'espace de recherche d'Issues](https://github.com/chemins-de-la-transition/plateforme/issues?q=is%3Aissue)
@@ -41,7 +41,7 @@ Mot de passe : celui de la boîte de messagerie des Chemins de la Transition. @j
    - Nulle part. Ça va nous être fastidieux de le découper en petites actions. Nous préférons que tu te charges de créer une issue pour chacun de tes paragraphes.  
  - _**J'ai envie de poser une question à tout le monde ou de solliciter un avis**_
    - surtout pas d'Issue GitHub, ça n'est pas un moyen de vote
-   - soit tu poses ta question dans le [canal CdlT - Contributeurs]
+   - soit tu poses ta question dans le ~~[canal CdlT - Contributeurs]~~ [canal CdlT - Beta Test V0.1]
    - soit tu attends la prochaine réunion du Cercle Plateforme
  - _**J'ai envie de proposer une issue avec plein de remarques dedans.**_
    - comme pour le .docx, nous préférons que tu découpes tes remarques en des Issues distinctes.
@@ -51,6 +51,7 @@ Mot de passe : celui de la boîte de messagerie des Chemins de la Transition. @j
 _Bon test et merci ;-)_
 
 [canal CdlT - Contributeurs]: https://app.element.io/#/room/#cdlt-contributeurs:matrix.virtual-assembly.org
+[canal CdlT - Beta Test V0.1]: https://app.element.io/#/room/#CdlT_Beta_Test_V0.1:matrix.org
 
 [Tutoriel GitHub](https://github.com/assemblee-virtuelle/Documentation/blob/master/Guide%20du%20nouvel%20arrivant/Tutoriel%20Github.md)
 
