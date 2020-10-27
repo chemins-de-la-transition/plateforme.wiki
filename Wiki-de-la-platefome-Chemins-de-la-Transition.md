@@ -1,4 +1,5 @@
 ## Réunions
+* [[Réunion Cercle Plateforme 27 octobre 2020]]
 * [[Cercle Plateforme mardi 13 octobre 2020]]
 * [[Réunion Cercle Plateforme 29 septembre-2020]]
 * [[Réunion Cercle-Plateforme 15 septembre 2020]]
