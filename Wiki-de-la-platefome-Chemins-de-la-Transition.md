@@ -57,3 +57,4 @@ _Résumé des CR : GDrive [Chemins de la Transition/SUIVI D'ACTIVITES CDLT 2019-
 * [[YesWiki]]
 * [[Comment puis-je aider sur la plateforme V1 ? C'est simple ...]]
 * [[Beta testeur V0.1 : comment ça marche ?]]
+* [[Notes sur l'archivage automatique de la plateforme]]
