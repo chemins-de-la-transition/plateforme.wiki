@@ -2,12 +2,12 @@
 
 ## Sommaire
 
- - [Connexion sécurisée SSH](#connexion-sécurisée-ssh)
- - FTP sur SSH
- - script PHP pour mysqldump - sauvegarde automatique de la base de données
- - mise en place de la sauvegarde régulière CRON sur OVH
- - script pour automatiser la copie FTP sur SSH
- - automatisation des sauvegardes en local - CRON
+ - [Connexion sécurisée SSH](#Connexion sécurisée SSH)
+ - [FTP sur SSH](#FTP sur SSH)
+ - [script PHP pour mysqldump - sauvegarde automatique de la base de données](#script PHP pour mysqldump - sauvegarde automatique de la base de données)
+ - [mise en place de la sauvegarde régulière CRON sur OVH](#mise en place de la sauvegarde régulière CRON sur OVH)
+ - [script pour automatiser la copie FTP sur SSH](#script pour automatiser la copie FTP sur SSH)
+ - [automatisation des sauvegardes en local - CRON](#automatisation des sauvegardes en local - CRON)
 
 ### Connexion sécurisée SSH
 
