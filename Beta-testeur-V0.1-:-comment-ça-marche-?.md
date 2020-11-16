@@ -50,7 +50,7 @@ Mot de passe : celui de la boîte de messagerie des Chemins de la Transition. @j
 
 _Bon test et merci ;-)_
 
-[canal CdlT - Contributeurs]: https://app.element.io/#/room/#cdlt-contributeurs:matrix.virtual-assembly.org
+[canal CdlT - Contributeurs]: https://app.element.io/#/room/#CdlT-contributeurs:matrix.virtual-assembly.org
 [canal CdlT - Beta Test V0.1]: https://app.element.io/#/room/#CdlT_Beta_Test_V0.1:matrix.org
 
 [Tutoriel GitHub](https://github.com/assemblee-virtuelle/Documentation/blob/master/Guide%20du%20nouvel%20arrivant/Tutoriel%20Github.md)
