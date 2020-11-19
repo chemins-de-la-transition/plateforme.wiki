@@ -10,6 +10,8 @@
 
 _Résumé des CR : GDrive [Chemins de la Transition/SUIVI D'ACTIVITES CDLT 2019-2020.docx](https://docs.google.com/document/d/1k7p-lGhbMlq6EumQCKwIfGU3gm1W-0QR/edit)_
 
+**[[Suivre les avancées de la plateforme V0.1]]
+
 ## Ressources 
 
 ### GitHub
