@@ -9,7 +9,7 @@
 * [[Rétrospective du 3 août]]  
 * [[Réunion du 9 juillet]]
 
-_Résumé des CR : GDrive [Chemins de la Transition/SUIVI D'ACTIVITES CDLT 2019-2020.docx](https://docs.google.com/document/d/1k7p-lGhbMlq6EumQCKwIfGU3gm1W-0QR/edit)_
+_Résumé des CR : GDrive [Chemins de la Transition/SUIVI D'ACTIVITES CDLT 2019-2020.docx](https://docs.google.com/document/d/1nN2HSrhKVShqguWqviPGL9Z9K9_48yRd3bv3Krb-9qA/edit)_
 
 **[[Suivre les avancées de la plateforme V0.1]]**
 
