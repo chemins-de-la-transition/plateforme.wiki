@@ -10,7 +10,8 @@ C'est assez simple.
 1. cliquer sur le label `Low priority` (visible aussi par [ce lien](https://github.com/chemins-de-la-transition/plateforme/projects/1?card_filter_query=label%3A%22Low+priority%22))
    - il ne reste que les issues et tâches non prioritaires, c'est à dire non bloquantes pour sortir la plateforme
 
-
-_Au 19 novembre 2020_:
- - 86 tâches faites (63 %) / 11 tâches en cours (8 %) / 39 tâches à faire (29 %) 
- - tâches non prioritaires : 3 tâches faites (2 % du total) / 1 tâche en cours (1 % du total) / 15 tâches à faire (11 % du total) 
+**Liste des tâches**
+|Date| terminées | en cours | à faire prioritaires | à faire non prioritaires | total |
+|:-| :-| :-| :-| :-| :-| 
+|19/11/2020| 86 (63 %)| 11 (8%)| 24 (18 %)| 15 (11 %)| 136| 
+|25/11/2020| 102 (63 %)| 7 (4%)| 28 (17 %)| 25 (15 %)| 162 (+ 19%)| 
