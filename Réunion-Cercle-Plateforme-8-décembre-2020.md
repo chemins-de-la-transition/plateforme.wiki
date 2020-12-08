@@ -2,7 +2,6 @@
 
 ## Relevé de décisions
 
- - Jérémy prend contact avec Lucie
  - Laurent teste la plateforme avec Jérémy
  - Margaux et Jérémy valident le processus d'import/export CSV
  - Voir entre Jérémy et Lucie comment résoudre la problématique de ne pas trop envoyer les usagers vers le site Wordpress ou sinon de solliciter le cercle communication pour retravailler le contenu de la plateforme
