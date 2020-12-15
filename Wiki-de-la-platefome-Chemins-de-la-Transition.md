@@ -1,4 +1,5 @@
 ## Réunions
+* [[Réunion décision mise en production éventuelle de la Plateforme 15 décembre 2020]]
 * [[Réunion Cercle Plateforme 8 décembre 2020]]
 * [[Réunion Cercle Plateforme 24 novembre 2020]]
 * [[Réunion Cercle Plateforme 10 novembre 2020]]
