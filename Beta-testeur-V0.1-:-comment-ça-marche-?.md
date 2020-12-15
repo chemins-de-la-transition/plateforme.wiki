@@ -14,7 +14,7 @@ _Tu as envie ou on t'a proposé de participer à tester la plateforme V0.1 YesWi
 **Connecté - hors d'un groupe** : cas d'un chemineur ; Identifiant : _**ProfilTestSansGroupe**_   
 **Contributeur - hors d'un groupe** : Identifiant : _**ProfilTestContributeurSansGroupe**_  
 **Lieu** : cas du profil associé à un lieu après modération : Identifiant : _**ProfilTestLieu**_  
-~~**Moderateur** : cas du profil modérateur qui peut modifier le contenu des fiches : Identifiant : _**ProfilTestModerateur**_  ~~ compte fermé
+~~**Moderateur** : cas du profil modérateur qui peut modifier le contenu des fiches : Identifiant : _**ProfilTestModerateur**_~~ compte fermé  
 **Editeur** : cas du profil éditeur qui peut modifier le contenu du site : Identifiant : _**ProfilTestEditeur**_  
 
 Mot de passe : celui de la boîte de messagerie des Chemins de la Transition. @j3rem:matrix.org vous le fournit en message privé (à chercher en cliquant sur l'onglet "Personnes", "+ Commencer une discussion").
