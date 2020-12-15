@@ -14,7 +14,7 @@ _Tu as envie ou on t'a proposé de participer à tester la plateforme V0.1 YesWi
 **Connecté - hors d'un groupe** : cas d'un chemineur ; Identifiant : _**ProfilTestSansGroupe**_   
 **Contributeur - hors d'un groupe** : Identifiant : _**ProfilTestContributeurSansGroupe**_  
 **Lieu** : cas du profil associé à un lieu après modération : Identifiant : _**ProfilTestLieu**_  
-**Moderateur** : cas du profil modérateur qui peut modifier le contenu des fiches : Identifiant : _**ProfilTestModerateur**_  
+~~**Moderateur** : cas du profil modérateur qui peut modifier le contenu des fiches : Identifiant : _**ProfilTestModerateur**_  ~~ compte fermé
 **Editeur** : cas du profil éditeur qui peut modifier le contenu du site : Identifiant : _**ProfilTestEditeur**_  
 
 Mot de passe : celui de la boîte de messagerie des Chemins de la Transition. @j3rem:matrix.org vous le fournit en message privé (à chercher en cliquant sur l'onglet "Personnes", "+ Commencer une discussion").
@@ -28,9 +28,9 @@ Mot de passe : celui de la boîte de messagerie des Chemins de la Transition. @j
 ## Comment partager mes remarques ?
 
  - Pour les remarques positives, les encouragements, déjà merci ;-) : 
-   - partage-les dans le ~~[canal CdlT - Contributeurs]~~ [canal CdlT - Beta Test V0.1], ça nous fera plaisir.
+   - partage-les dans le [canal CdlT - Plateforme], ça nous fera plaisir.
    (GitHub n'est pas vraiment adéquat pour ces partages)
- - _**J'ai une question, une demande d'aide.**_ Idem : ~~[canal CdlT - Contributeurs]~~ [canal CdlT - Beta Test V0.1] ou en direct en message privé @j3rem:matrix.org
+ - _**J'ai une question, une demande d'aide.**_ Idem : [canal CdlT - Plateforme] ou en direct en message privé @j3rem:matrix.org
  - _**J'ai une proposition d'amélioration, j'ai trouvé une erreur, j'ai trouvé un bug**_:
    - découpe ta remarque en plusieurs actions unitaires
    - rends-toi sur [l'espace de recherche d'Issues](https://github.com/chemins-de-la-transition/plateforme/issues?q=is%3Aissue)
@@ -51,7 +51,7 @@ Mot de passe : celui de la boîte de messagerie des Chemins de la Transition. @j
 _Bon test et merci ;-)_
 
 [canal CdlT - Contributeurs]: https://app.element.io/#/room/#CdlT-contributeurs:matrix.virtual-assembly.org
-[canal CdlT - Beta Test V0.1]: https://app.element.io/#/room/#CdlT_Beta_Test_V0.1:matrix.org
+[canal CdlT - Plateforme]: https://app.element.io/#/room/#CdlT-Plateforme:matrix.virtual-assembly.org
 
 [Tutoriel GitHub](https://github.com/assemblee-virtuelle/Documentation/blob/master/Guide%20du%20nouvel%20arrivant/Tutoriel%20Github.md)
 
