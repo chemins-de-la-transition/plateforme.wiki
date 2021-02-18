@@ -1,4 +1,4 @@
-## Réunions
+## Réunions Technique plateforme avant décembre 2020
 * [[SemApps Début de développement (relevé de décision de la semaine du 15 février)]]
 * [[Réunion décision mise en production éventuelle de la Plateforme 15 décembre 2020]]
 * [[Réunion Cercle Plateforme 8 décembre 2020]]
