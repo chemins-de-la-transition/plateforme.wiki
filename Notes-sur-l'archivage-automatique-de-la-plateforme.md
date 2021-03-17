@@ -13,6 +13,8 @@
 
 ### Script local de sauvegarde
 
+**ATTENTION : ce script ne fonctionne que si votre NomWiki est correctement autorisé dans wakka.config.php**
+
  - sur votre ordinateur en Linux, créer le fichier suivant `saveCdlT.sh` en mettant à jour `<YOUR_USER_NAME>` et `<YOUR_PWD_IN_md5>`
 ```
 #!/bin/bash
