@@ -2,45 +2,61 @@
 
 ## Sommaire
 
- - [Connexion sécurisée SSH](#Connexion-sécurisée-SSH)
- - [FTP sur SSH](#FTP-sur-SSH)
- - [script PHP pour mysqldump - sauvegarde automatique de la base de données](#script-PHP-pour-mysqldump---sauvegarde-automatique-de-la-base-de-données)
- - [mise en place de la sauvegarde régulière CRON sur OVH](#mise-en-place-de-la-sauvegarde-régulière-CRON-sur-OVH)
- - [script pour automatiser la copie FTP sur SSH](#script-pour-automatiser-la-copie-FTP-sur-SSH)
+ - [SFTP](#SFTP)
+ - [Script local de sauvegarde](#Script-local-de-sauvegarde)
  - [automatisation des sauvegardes en local - CRON](#automatisation-des-sauvegardes-en-local---CRON)
 
-### Connexion sécurisée SSH
+### SFTP
 
-_L'accès au serveur OVH de façon sécurisée permet de réduire les risques de piratage mal-intentionné._
+ - l'option a été activé dans OVH Manager
+ - il suffit de se connecter en sftp au lieu de ftp
 
-* _[Source possible](https://www.ovh.com/manager/web/#/configuration/hosting/lescheminsdelatransition.org?tab=FTP)_
-* [Doc OVH](https://docs.ovh.com/fr/hosting/mutualise-le-ssh-sur-les-hebergements-mutualises/)
+### Script local de sauvegarde
 
-L'offre d’hébergement OVH des CdlT bénéficie-t-elle d’un accès SSH ?
-* --> oui : où trouver les infos ?
-* --> non : upgrader l'offre d'hébergement ?
-(OVH veut peut-être proposer ce type de service en option : 
-[Cloud archive](https://www.ovhcloud.com/fr/public-cloud/cloud-archive/) / [Lien tarifs](https://www.ovhcloud.com/fr/public-cloud/prices/#473)
-
-Installation ssh côté serveur (généralités) et côté client, quelques tutos pouvant servir de base : 
-* https://www.numelion.com/installer-et-configurer-un-serveur-ssh-avec-openssh.html (vidéo + texte)
-* https://www.youtube.com/watch?v=eTADD4lrA5Q (vidéo)
-* https://doc.ubuntu-fr.org/ssh (texte et code, assez synthétique)
-
-
-### FTP sur SSH
-
-### script PHP pour mysqldump - sauvegarde automatique de la base de données
-
-* _[Source possible](https://forum.ovh.com/showthread.php/82587-Dump-SQL)_
-* _[Source possible, mode tutoriel](http://www.responsive-mind.fr/script-sauvegarde-shell/)_
-
-### mise en place de la sauvegarde régulière CRON sur OVH
-
-_[Source possible](https://www.ovh.com/manager/web/#/configuration/hosting/lescheminsdelatransition.org?tab=CRON)_
-
-### script pour automatiser la copie FTP sur SSH
+ - sur votre ordinateur en Linux, créer le fichier suivant `saveCdlT.sh` en mettant à jour `<YOUR_USER_NAME>` et `<YOUR_PWD_IN_md5>`
+```
+#!/bin/bash
+file_name="cdlt_palteforme"
+dateTime=`date +%FT%H-%M-%S`
+currentFileNamePre="archive/"$file_name"_"
+currentFileNamePost="_"$dateTime".zip"
+mkdir -p archive
+url="https://lescheminsdelatransition.org/plateforme/?GererSite"
+# label: name
+user_name="<YOUR_USER_NAME>"
+# label: password and password_confirm_md5
+pwd_md5="<YOUR_PWD_IN_md5>"
+mode="pages"
+currentFileName=$currentFileNamePre$mode$currentFileNamePost
+curl $url --cookie "name=$user_name;password=$pwd_md5"  -o $currentFileName -d "password_confirm_md5=$pwd_md5" -d "export=$mode" --silent
+mode="forms"
+currentFileName=$currentFileNamePre$mode$currentFileNamePost
+curl $url --cookie "name=$user_name;password=$pwd_md5"  -o $currentFileName -d "password_confirm_md5=$pwd_md5" -d "export=$mode" --silent
+mode="entries"
+currentFileName=$currentFileNamePre$mode$currentFileNamePost
+curl $url --cookie "name=$user_name;password=$pwd_md5"  -o $currentFileName -d "password_confirm_md5=$pwd_md5" -d "export=$mode" --silent
+mode="sql"
+currentFileName=$currentFileNamePre$mode$currentFileNamePost
+curl $url --cookie "name=$user_name;password=$pwd_md5"  -o $currentFileName -d "password_confirm_md5=$pwd_md5" -d "export=$mode" --silent
+```
 
 ### automatisation des sauvegardes en local - CRON
 
-[Source OVH](https://docs.ovh.com/fr/hosting/mutualise-taches-automatisees-cron/)
+sur votre ordinateur Linux, en ligne de commande taper
+```
+
+#!/bin/bash
+# full path to folder
+folder="/cdlt_plateforme/"
+fileName="dump_wiki.sh"
+tmpfilename="crontabTmpFile.txt"
+outputfilename="outputAutoSaveDump.log"
+logfilename="logAutoSaveDump.log"
+crontab -l > $tmpfilename
+# all days at 8:03am
+echo '3 8 * * *'" cd $folder && $folder$fileName > $outputfilename 2> $logfilename" >> $tmpfilename
+# import new option
+crontab $tmpfilename
+rm $tmpfilename
+
+```
