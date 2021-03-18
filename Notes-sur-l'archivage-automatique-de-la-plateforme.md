@@ -9,7 +9,8 @@
 ### SFTP
 
  - l'option a été activé dans OVH Manager
- - il suffit de se connecter en sftp au lieu de ftp
+ - il suffit de se connecter en sftp au lieu de ftp pour accéder aux fichiers du site.
+ - _il n'est pas nécessaire de se connecter en SFTP pour la suite ci-dessous_
 
 ### Script local de sauvegarde
 
